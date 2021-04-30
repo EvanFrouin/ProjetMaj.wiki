@@ -37,7 +37,7 @@ Vous devez maintenant avoir accès à la GUI de configuration via ces identifian
 * login: ** admin**
 * password: **secret**
 
-
+![](https://github.com/EvanFrouin/ProjetMaj/blob/main/wiki/raspap_gui.png?raw=true)
 
 Si vous n'avez pas accès à la GUI, le hotspot est configurable via ces fichiers de configuration:
 
