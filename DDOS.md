@@ -46,7 +46,7 @@
 
 # Step 3 - Options d'attaque
 
-**Note 9: cliquer sur "Append random chars to the subsite**
+**Note 9: cliquer sur "Append random chars to the subsite"**
 
 **Note 10: sélectionner UDP**
 
