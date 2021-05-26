@@ -8,37 +8,37 @@
 
 # Step 1 - Installer LOIC
 
-root@kali:~# aptitude install git-core monodevelop
+`root@kali:~# aptitude install git-core monodevelop`
 
 **Note 2: Création d'un répertoire LOIC.**
 
-root@kali:~# cd /root/Desktop
+`root@kali:~# cd /root/Desktop`
 
-root@kali:~/Desktop# mkdir loic
+`root@kali:~/Desktop# mkdir loic`
 
-root@kali:~/Desktop# cd loic
+`root@kali:~/Desktop# cd loic`
 
 **Note 3: importation du logiciel.**
 
-root@kali:~/Desktop/loic# wget https://raw.github.com/nicolargo/loicinstaller/master/loic.sh
+`root@kali:~/Desktop/loic# wget https://raw.github.com/nicolargo/loicinstaller/master/loic.sh`
 
 **Note 4: changement de permission.**
 
-root@kali:~/Desktop/loic# chmod 777 loic.sh
+`root@kali:~/Desktop/loic# chmod 777 loic.sh`
 
 **Note 5: installation.**
 
-root@kali:~/Desktop/loic# ./loic.sh install
+`root@kali:~/Desktop/loic# ./loic.sh install`
 
-root@kali:~/Desktop/loic# ./loic.sh update
+`root@kali:~/Desktop/loic# ./loic.sh update`
 
 **Note 6: installation compilateur GMCS.**
 
-root@kali:~/Desktop/loic# apt-get install mono-gmcs
+`root@kali:~/Desktop/loic# apt-get install mono-gmcs`
 
 # Step 2 - Configuration DDOS LOIC
 
-root@kali:~/Desktop/loic# ./loic.sh run
+`root@kali:~/Desktop/loic# ./loic.sh run`
 
 **Note 7: mettre l'URL du site dans LOIC.**
 
