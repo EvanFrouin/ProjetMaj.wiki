@@ -23,7 +23,7 @@ Then we will configure the Wireless USB Adapter into monitor mode. We will begin
 
 `sudo airmon-ng`
 
-> **Note 1**: If you don't see anything then verify that your Wireless USB Adaptateur is compatible and reinstall the drivers.
+> **Note 3**: If you don't see anything then verify that your Wireless USB Adaptateur is compatible and reinstall the drivers.
 
 Next, we will activate the monitor mode on your interface:
 
@@ -62,3 +62,21 @@ We will start by running the command `airodump-ng` with four arguments:
 The complete command is:
 
 `airodump-ng -w output -c 3 -bssid AB:CD:EF:01:23:F9 mon0`
+
+If you are impatient to wait for a host to connect or reconnect, you can use this command in a new window to make the process faster:
+
+`airplay-ng -0 0 -a AB:CD:EF:01:23:F9 mon0`
+
+After two minutes, you should have collected enough data to stop both commands.
+
+# Step 4 - Crack the password
+
+We will now crack the password with a dictionary list. 
+
+> **Note 4**: If you don't have it on your VM, here is a link that can help you: [SecLists](https://github.com/danielmiessler/SecLists/tree/master/Passwords)
+
+We are going to use the following command:
+
+`aircrack-ng outfile-01.cap -w /usr/share/seclists/Passwords/darkc0de.txt`
+
+Let's wait the `KEY FOUND! [<password>]` and we are done.
