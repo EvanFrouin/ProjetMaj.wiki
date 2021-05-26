@@ -49,3 +49,33 @@ web
  \_ __init.py__
 ```
 
+### db
+
+Fichiers relatifs à la base de données. Les fichiers `patients.csv` et `rooms.json` servent à initialiser la base de données lors d'un premier setup. `__init__.py` contient les modèles de la base de données ainsi que les fonctions CRUD.
+
+### misc
+
+Dockerfile pour construire l'image contenant le serveur web, ainsi que le requirements.txt contenant les modules nécessaires.
+
+### routes
+
+Blueprints avec les différentes routes du serveur web :
+* `admin.py`, administration des chambres et utilisateurs
+* `auth.py`, gestion du login et du signup
+* `main.py`, autres pages du site
+
+### script
+
+Script `client.py` simulant l'envoi de données au serveur pour tester l'affichage dynamique à l'aide de graphiques.
+
+### sockets
+
+`__init__.py` pour définir l'ensemble des messages que le serveur doit envoyer ainsi que les listeners qu'il doit mettre en place.
+
+### static
+
+Fichiers CSS pour l'UI du site.
+
+### templates
+
+Fichiers formatés en Jinja utilisés par Flask pour générer dynamiquement les pages web.
