@@ -67,7 +67,7 @@ The complete command is:
 
 If you are impatient to wait for a host to connect or reconnect, you can use this command in a new window to make the process faster:
 
-`airplay-ng -0 0 -a AB:CD:EF:01:23:F9 wlan0`
+`aireplay-ng -0 0 -a AB:CD:EF:01:23:F9 wlan0`
 
 After two minutes, you should have collected enough data to stop both commands.
 
