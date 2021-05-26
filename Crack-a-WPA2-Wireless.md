@@ -31,7 +31,7 @@ Next, we will activate the monitor mode on your interface:
 
 We will receive a response that our interface is set as monitor mode. Let's call it wlan0.
 
-> **Note 4**: If you have an error, you might to run the following command `sudo airmon-ng check kill` and retry `sudo airmon-ng start <interface_name>`.
+> **Note 4**: If you have an error, you might need to run the following command `sudo airmon-ng check kill` and retry `sudo airmon-ng start <interface_name>`.
 
 # Step 2 - List the network around you
 
