@@ -1,5 +1,5 @@
 # Tools
-To realise the next step you might need some usefool tools:
+To realise the next step you might need some useful tools:
 * airmon-ng
 * airodump-ng
 * aireplay-ng
@@ -8,19 +8,57 @@ To realise the next step you might need some usefool tools:
 # Hardware
 We are going to use a [Kali Linux](https://www.kali.org/downloads/) VM with a Wireless [Archer T3U Plus](https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u-plus/) USB Adapatator from Tp-Link.
 
-> **Note 1**: Any other VM which run the tools needed would be great.
+> **Note 1**: Any other VM which runs the tools needed would be great.
 
 > **Note 2**: Don't forget to add your Wireless USB Adaptateur as a USB device on your VM and to have the drivers needed. There is the one compatible with most of them: [RTL8812xx](https://github.com/nlkguy/archer-t2u-plus-linux).
 
-# Step 1 - Configure the Wireless USB Adaptater
-We would recommand you to start by updating the paquets:
+# Step 1 - Configure the Wireless USB Adapter
+We would recommend you to start by updating the packets:
 
 `sudo apt update`
 
 `sudo apt upgrade`
 
-Then we will configure the Wireless USB Adaptater into monitor mode. We will begin by listing the wireless interfaces taht support monitor mode with:
+Then we will configure the Wireless USB Adapter into monitor mode. We will begin by listing the wireless interfaces that support monitor mode with:
 
 `sudo airmon-ng`
 
 > **Note 1**: If you don't see anything then verify that your Wireless USB Adaptateur is compatible and reinstall the drivers.
+
+Next, we will activate the monitor mode on your interface:
+
+`sudo airmon-ng start <interface_name>`
+
+You should see a new interface with `sudo airmon-ng` named `mon0` or equivalent.
+
+# Step 2 - List the network around you
+
+We will launch the command:
+
+`sudo airodump-ng mon0`
+
+Then, you should see an output like the one below.
+
+`CH 13 ][ Elapsed: 52 s ][ 2017–07–23 15:49`
+
+`BSSID PWR Beacons #Data, #/s CH MB ENC CIPHER AUTH ESSID` 
+
+`AB:CD:EF:01:23:F9 -81 19 0 0 3 54e WPA2 CCMP PSK My_WiFi` 
+
+`...`
+
+Now you will be able to find your target, so keep its information for the next step.
+
+# Step3 - Collect the data
+Our goals would be to collect enough information and capture a 4-way Handshake.
+
+We will start by running the command `airodump-ng` with four arguments:
+
+* `-w <file_name>` is to create a new file wich will contain the data collected ;
+* `-c <channel_number>` is to select the channel we are going to listen ;
+* `-bssid <mac_address>` is to select the network ;
+* `mon0` is to specify the interface we are going to use.
+
+The complete command is:
+
+`airodump-ng -w output -c 3 -bssid AB:CD:EF:01:23:F9 mon0`
