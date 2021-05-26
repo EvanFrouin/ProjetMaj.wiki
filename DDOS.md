@@ -32,5 +32,26 @@ root@kali:~/Desktop/loic# ./loic.sh install
 
 root@kali:~/Desktop/loic# ./loic.sh update
 
-# Step 2 - List the network around you
-We will launch the command:
+**Note 6: installation compilateur GMCS.**
+
+root@kali:~/Desktop/loic# apt-get install mono-gmcs
+
+# Step 2 - Configuration DDOS LOIC
+
+root@kali:~/Desktop/loic# ./loic.sh run
+
+**Note 7: mettre l'URL du site dans LOIC.**
+
+**Note 8: cliquer sur Lock on**
+
+# Step 3 - Options d'attaque
+
+**Note 9: cliquer sur "Append random chars to the subsite**
+
+**Note 10: sélectionner UDP**
+
+**Note 11: sélectionner Threads 50**
+
+# Step 4 - Lancer l'attaque
+
+**Note 12: cliquer sur" IMMA CHARGIN MAH LAZER"**
