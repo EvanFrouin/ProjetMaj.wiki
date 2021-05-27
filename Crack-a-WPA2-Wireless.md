@@ -63,7 +63,7 @@ We will start by running the command `airodump-ng` with four arguments:
 
 The complete command is:
 
-`airodump-ng -w output -c 3 -bssid AB:CD:EF:01:23:F9 wlan0`
+`airodump-ng -w output -c 3 --bssid AB:CD:EF:01:23:F9 wlan0`
 
 If you are impatient to wait for a host to connect or reconnect, you can use this command in a new window to make the process faster:
 
