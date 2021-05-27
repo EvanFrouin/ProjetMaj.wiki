@@ -33,4 +33,4 @@ We are now able to intercept every traffic and data going through our target!
 
 # Step 4 - Enjoy!
 
-Now that you can listen and see all the data exchange on the network, you are able to read `username` and `password` from a connection session if the login page doesn't have `HTTPS`. In general, we can get and understand all the non encrypted data on the network.
+Now that you can listen and see all the data exchange on the network, you are able to read `username` and `password` from a connection session if the login page doesn't have `HTTPS`. In general, we can get and understand all the non-encrypted data on the network.
